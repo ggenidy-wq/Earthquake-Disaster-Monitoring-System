@@ -1,0 +1,257 @@
+Region,Frequency,Average Magnitude,Median Magnitude,Highest Magnitude,Lowest Magnitude,Standard Deviation,Risk Level
+Peru,242,4.49,4.4,6.2,4.0,0.35,Medium
+Guam,146,4.53,4.5,6.0,4.0,0.38,Medium
+Chile,549,4.37,4.3,6.4,4.0,0.34,High
+Northern Mariana Islands,169,4.37,4.3,5.6,4.0,0.3,Medium
+Vanuatu,339,4.58,4.5,5.9,4.0,0.38,Medium
+Russia,4087,4.51,4.4,7.8,4.0,0.38,High
+Indonesia,1423,4.51,4.4,6.7,4.0,0.36,High
+China,204,4.46,4.4,5.8,4.0,0.29,Medium
+Venezuela,42,4.55,4.5,6.3,4.0,0.47,Medium
+Japan,1075,4.53,4.5,6.8,4.0,0.39,High
+Yemen,20,4.49,4.4,5.3,4.3,0.26,Medium
+Burma (Myanmar),123,4.49,4.4,6.7,4.0,0.35,Medium
+Philippines,800,4.56,4.5,7.4,4.0,0.38,High
+Afghanistan,198,4.38,4.3,6.2,4.0,0.39,Medium
+Iceland,26,4.65,4.5,5.4,4.1,0.4,Medium
+Alaska,439,4.45,4.3,6.2,4.0,0.44,Medium
+Timor Leste,211,4.4,4.3,6.2,4.0,0.32,Medium
+Argentina,349,4.5,4.4,6.4,4.0,0.36,Medium
+Banda Sea,61,4.46,4.4,6.4,4.0,0.35,Medium
+southeast Indian Ridge,40,4.77,4.6,6.6,4.2,0.52,Medium
+Kermadec Islands region,152,4.61,4.5,6.2,4.0,0.39,Medium
+South Sandwich Islands region,292,4.69,4.6,6.1,4.0,0.38,Medium
+Tonga,465,4.57,4.5,7.0,4.0,0.38,High
+Papua New Guinea,865,4.56,4.5,6.9,4.0,0.37,High
+southeast of the Loyalty Islands,58,4.65,4.6,5.6,4.0,0.33,Medium
+Micronesia,34,4.64,4.6,5.4,4.1,0.34,Medium
+Fiji,220,4.35,4.3,5.7,4.0,0.27,Medium
+CA,24,4.34,4.23,5.21,4.03,0.31,Medium
+Guatemala,91,4.5,4.4,5.9,4.0,0.41,Medium
+west of Macquarie Island,30,4.81,4.6,6.2,4.2,0.62,Medium
+Australia,15,4.45,4.4,5.1,4.0,0.36,Medium
+Bolivia,42,4.39,4.4,5.3,4.0,0.29,Medium
+Syria,1,4.4,4.4,4.4,4.4,0.0,Low
+Japan region,188,4.43,4.4,5.6,4.0,0.28,Medium
+Mid-Indian Ridge,89,4.66,4.6,5.5,4.0,0.33,Medium
+Fiji region,175,4.37,4.3,5.6,4.0,0.26,Medium
+Tanzania,19,4.47,4.4,5.0,4.2,0.25,Medium
+Greece,527,4.34,4.3,6.2,4.0,0.29,High
+India,146,4.52,4.5,5.5,4.0,0.33,Medium
+Reykjanes Ridge,52,4.58,4.5,6.9,4.0,0.44,Medium
+south of the Fiji Islands,349,4.46,4.4,6.6,4.0,0.35,Medium
+El Salvador,72,4.46,4.3,6.2,4.0,0.44,Medium
+Tajikistan,71,4.28,4.2,5.8,4.0,0.24,Medium
+Dominican Republic,35,4.37,4.24,5.85,4.0,0.46,Medium
+western Xizang,22,4.46,4.4,5.1,4.0,0.35,Medium
+Nicaragua,56,4.45,4.4,5.2,4.1,0.23,Medium
+western Indian-Antarctic Ridge,85,4.54,4.5,6.2,4.0,0.37,Medium
+Taiwan,124,4.54,4.4,6.6,4.0,0.42,Medium
+D'Entrecasteaux Islands region,3,4.07,4.0,4.2,4.0,0.12,Low
+New Zealand,189,4.5,4.4,6.7,4.0,0.4,Medium
+Wallis and Futuna,48,4.5,4.35,6.6,4.0,0.5,Medium
+New Caledonia,24,4.6,4.6,5.1,4.2,0.27,Medium
+Drake Passage,61,4.84,4.7,7.6,4.2,0.51,High
+central Mid-Atlantic Ridge,126,4.73,4.6,6.6,4.3,0.36,Medium
+northern Mid-Atlantic Ridge,58,4.59,4.5,5.6,4.2,0.28,Medium
+Scotia Sea,25,4.73,4.7,6.6,4.2,0.49,Medium
+Easter Island region,25,4.74,4.6,5.4,4.4,0.3,Medium
+Colombia,84,4.48,4.4,6.3,4.0,0.38,Medium
+Morocco,3,4.57,4.5,5.1,4.1,0.5,Medium
+Norwegian Sea,7,4.54,4.4,5.0,4.1,0.33,Medium
+Mexico,179,4.49,4.3,6.2,4.0,0.46,Medium
+Taiwan Earthquake,1,6.0,6.0,6.0,6.0,0.0,Medium
+Iran,185,4.34,4.3,5.6,4.0,0.3,Medium
+Sudan,6,4.32,4.35,4.5,4.1,0.18,Low
+Guadeloupe,40,4.61,4.5,6.5,4.1,0.46,Medium
+Solomon Islands,185,4.61,4.5,6.3,4.0,0.4,Medium
+Pacific-Antarctic Ridge,51,4.93,4.8,6.3,4.2,0.49,Medium
+Mongolia,9,4.44,4.3,5.4,4.0,0.46,Medium
+Galapagos Triple Junction region,5,4.44,4.4,4.8,4.3,0.21,Low
+Turkmenistan,5,4.46,4.2,5.1,4.2,0.4,Medium
+West Chile Rise,34,4.7,4.6,5.7,4.1,0.36,Medium
+Laos,2,4.35,4.35,4.4,4.3,0.07,Low
+south of Africa,24,4.51,4.45,5.2,4.2,0.24,Medium
+Balleny Islands region,24,4.95,5.0,5.6,4.3,0.43,Medium
+Oregon,16,4.78,4.7,5.9,4.1,0.52,Medium
+off the coast of Oregon,8,4.42,4.3,5.4,4.0,0.47,Medium
+Costa Rica,36,4.53,4.4,5.9,4.0,0.38,Medium
+Pakistan,49,4.43,4.4,5.2,4.0,0.27,Medium
+Ecuador,61,4.57,4.5,6.3,4.0,0.45,Medium
+Mariana Islands region,39,4.39,4.4,5.2,4.0,0.28,Medium
+Kuril Islands,49,4.42,4.4,6.0,4.0,0.41,Medium
+Panama,26,4.69,4.5,6.2,4.0,0.58,Medium
+Croatia,3,4.47,4.4,4.6,4.4,0.12,Low
+Portugal,20,4.51,4.4,5.2,4.0,0.34,Medium
+South Indian Ocean,20,4.63,4.6,5.7,4.2,0.35,Medium
+Carlsberg Ridge,51,4.55,4.5,5.3,4.1,0.32,Medium
+Chagos Archipelago region,25,4.61,4.6,5.5,4.3,0.27,Medium
+east of the Kuril Islands,15,4.61,4.4,6.1,4.1,0.53,Medium
+Turkey,133,4.43,4.3,6.2,4.0,0.4,Medium
+Saudi Arabia,25,4.32,4.3,5.2,4.0,0.25,Medium
+southern Mid-Atlantic Ridge,83,4.78,4.7,6.2,4.2,0.34,Medium
+Southwest Indian Ridge,29,4.59,4.6,5.0,4.2,0.22,Medium
+Italy,18,4.4,4.3,5.2,4.0,0.37,Medium
+southeast of Easter Island,24,4.85,4.85,5.6,4.3,0.4,Medium
+Nepal,68,4.4,4.3,5.4,4.0,0.32,Medium
+Svalbard and Jan Mayen,26,4.47,4.35,6.5,4.0,0.5,Medium
+Mauritius,10,4.47,4.5,4.7,4.2,0.15,Low
+North Atlantic Ocean,6,4.63,4.7,4.9,4.3,0.3,Low
+Cyprus,14,4.49,4.35,5.3,4.0,0.41,Medium
+Ukraine,2,4.3,4.3,4.5,4.1,0.28,Low
+Greenland,20,4.38,4.4,4.8,4.1,0.19,Low
+south of Tonga,24,4.77,4.7,5.6,4.1,0.41,Medium
+Kyrgyzstan,25,4.36,4.3,5.1,4.0,0.29,Medium
+southern East Pacific Rise,40,4.79,4.7,6.0,4.2,0.39,Medium
+Azores Islands region,6,4.53,4.5,4.8,4.3,0.16,Low
+Canada,17,4.39,4.3,5.2,4.0,0.36,Medium
+south of the Kermadec Islands,107,4.54,4.5,5.4,4.0,0.32,Medium
+Davis Strait,4,4.45,4.4,4.8,4.2,0.26,Low
+Japan Earthquake,1,7.6,7.6,7.6,7.6,0.0,High
+Democratic Republic of the Congo,4,4.45,4.45,4.7,4.2,0.24,Low
+Poland,10,4.34,4.3,4.7,4.1,0.2,Low
+Spain,4,4.47,4.35,5.2,4.0,0.51,Medium
+2025 Hubbard Glacier Earthquake,1,7.0,7.0,7.0,7.0,0.0,High
+Uzbekistan,8,4.38,4.35,4.6,4.2,0.15,Low
+Puerto Rico,9,4.14,4.05,4.4,4.0,0.16,Low
+Saint Helena,6,4.72,4.7,5.1,4.4,0.3,Medium
+Bangladesh,6,4.37,4.15,5.4,4.1,0.51,Medium
+Vanuatu region,11,4.6,4.4,6.4,4.2,0.63,Medium
+Ecuador region,4,4.28,4.25,4.5,4.1,0.17,Low
+off the coast of Ecuador,6,4.72,4.7,5.2,4.3,0.32,Medium
+south of Panama,6,4.58,4.6,5.1,4.2,0.37,Medium
+central East Pacific Rise,21,4.73,4.6,5.7,4.3,0.39,Medium
+north of Ascension Island,25,4.7,4.7,5.2,4.2,0.23,Medium
+New Zealand region,6,4.58,4.45,5.2,4.3,0.33,Medium
+Macquarie Island region,60,4.72,4.6,7.0,4.2,0.59,High
+Hawaii,6,4.28,4.29,4.5,4.06,0.18,Low
+Brazil,9,4.42,4.3,5.0,4.0,0.32,Medium
+Cayman Islands,13,4.68,4.3,7.6,4.1,0.95,High
+Somalia,15,4.38,4.4,5.2,4.1,0.26,Medium
+U.S. Virgin Islands,6,4.37,4.1,5.63,4.01,0.63,Medium
+Martinique,4,4.53,4.45,4.9,4.3,0.26,Low
+Eritrea,3,5.07,5.4,5.5,4.3,0.67,Medium
+Ethiopia,263,4.47,4.4,5.9,4.0,0.29,Medium
+Iraq,1,4.3,4.3,4.3,4.3,0.0,Low
+Bouvet Island region,5,4.6,4.5,5.0,4.4,0.23,Medium
+Revilla Gigedo Islands region,17,4.69,4.3,5.8,4.0,0.66,Medium
+Greenland Sea,13,4.44,4.3,5.7,4.1,0.42,Medium
+north of Svalbard,10,4.29,4.2,4.6,4.1,0.17,Low
+Socotra region,3,4.4,4.3,4.6,4.3,0.17,Low
+Owen Fracture Zone region,10,4.43,4.3,5.2,4.2,0.31,Medium
+Honduras,22,4.48,4.5,4.9,4.0,0.27,Low
+Barbados,3,4.53,4.4,4.9,4.3,0.32,Low
+India region,26,4.48,4.35,6.0,4.1,0.41,Medium
+north of Severnaya Zemlya,16,4.59,4.45,5.2,4.0,0.4,Medium
+Vietnam,7,4.37,4.3,4.7,4.1,0.21,Low
+Palau region,1,4.4,4.4,4.4,4.4,0.0,Low
+off the coast of Central America,7,4.49,4.6,4.8,4.1,0.25,Low
+United Arab Emirates,1,4.3,4.3,4.3,4.3,0.0,Low
+Armenia,2,4.4,4.4,4.4,4.4,0.0,Low
+Rwanda,2,4.35,4.35,4.4,4.3,0.07,Low
+east of the North Island of New Zealand,7,4.39,4.3,4.8,4.1,0.25,Low
+South Atlantic Ocean,6,4.88,4.95,5.2,4.4,0.29,Medium
+Bermuda,1,4.0,4.0,4.0,4.0,0.0,Low
+American Samoa,2,4.5,4.5,4.6,4.4,0.14,Low
+Montenegro,3,4.13,4.1,4.3,4.0,0.15,Low
+Beaufort Sea,1,5.3,5.3,5.3,5.3,0.0,Medium
+Romania,6,4.25,4.25,4.4,4.1,0.1,Low
+Falkland Islands region,3,4.67,4.7,5.0,4.3,0.35,Medium
+Hungary,2,4.05,4.05,4.1,4.0,0.07,Low
+Antigua and Barbuda,4,4.33,4.3,4.4,4.3,0.05,Low
+Malta,5,4.54,4.5,5.1,4.0,0.4,Medium
+Ascension Island region,6,4.67,4.6,5.0,4.5,0.18,Medium
+Albania,3,4.3,4.3,4.4,4.2,0.1,Low
+Algeria,2,4.65,4.65,4.8,4.5,0.21,Low
+Libya,3,4.27,4.2,4.5,4.1,0.21,Low
+Samoa,4,4.5,4.4,4.9,4.3,0.27,Low
+Indian Ocean Triple Junction,9,4.49,4.5,4.6,4.4,0.08,Low
+Federated States of Micronesia,2,5.4,5.4,5.9,4.9,0.71,Medium
+Texas,4,4.67,4.7,5.0,4.3,0.3,Medium
+Svalbard region,1,4.9,4.9,4.9,4.9,0.0,Low
+southwest of Africa,13,4.72,4.6,6.2,4.2,0.56,Medium
+off the west coast of northern Sumatra,3,4.57,4.5,4.8,4.4,0.21,Low
+North Pacific Ocean,2,4.4,4.4,4.5,4.3,0.14,Low
+northern East Pacific Rise,12,4.84,4.75,5.6,4.1,0.52,Medium
+Saint Vincent and the Grenadines,1,4.8,4.8,4.8,4.8,0.0,Low
+Russia region,3,4.33,4.3,4.5,4.2,0.15,Low
+eastern Greenland,2,4.45,4.45,4.9,4.0,0.64,Low
+south of the Mariana Islands,1,5.1,5.1,5.1,5.1,0.0,Medium
+northwest of Australia,2,4.6,4.6,4.9,4.3,0.42,Low
+Tunisia,6,4.53,4.45,5.1,4.2,0.33,Medium
+Grenada,2,4.3,4.3,4.3,4.3,0.0,Low
+Celebes Sea,2,4.3,4.3,4.3,4.3,0.0,Low
+Tristan da Cunha region,2,5.2,5.2,5.6,4.8,0.57,Medium
+South Shetland Islands,3,4.67,4.8,4.8,4.4,0.23,Low
+Utah,1,4.13,4.13,4.13,4.13,0.0,Low
+South Africa,3,4.63,4.8,4.8,4.3,0.29,Low
+Palau,2,4.6,4.6,4.6,4.6,0.0,Low
+Bhutan,1,4.3,4.3,4.3,4.3,0.0,Low
+east of the South Sandwich Islands,14,4.9,4.85,5.6,4.4,0.36,Medium
+southwest of Australia,1,4.7,4.7,4.7,4.7,0.0,Low
+Nevada,3,4.27,4.0,4.8,4.0,0.46,Low
+northwest of the Kuril Islands,9,4.52,4.3,5.9,4.0,0.59,Medium
+Kazakhstan,14,4.37,4.3,5.2,4.0,0.33,Medium
+Malaysia,2,4.15,4.15,4.3,4.0,0.21,Low
+2025 Southern Drake Passage Earthquake,1,7.5,7.5,7.5,7.5,0.0,High
+Azerbaijan,3,4.23,4.3,4.4,4.0,0.21,Low
+south of Timor,1,4.8,4.8,4.8,4.8,0.0,Low
+Azores-Cape St. Vincent Ridge,2,5.15,5.15,5.5,4.8,0.49,Medium
+southeast of the Galapagos Islands,1,4.5,4.5,4.5,4.5,0.0,Low
+Saint Eustatius and Saba,1,4.4,4.4,4.4,4.4,0.0,Low
+Russia Earthquake,2,8.1,8.1,8.8,7.4,0.99,High
+Mauritius - Reunion region,7,4.63,4.5,4.9,4.5,0.17,Low
+Burundi,2,4.85,4.85,5.2,4.5,0.49,Medium
+Djibouti,1,4.5,4.5,4.5,4.5,0.0,Low
+Madagascar,3,4.5,4.6,4.6,4.3,0.17,Low
+Iceland region,5,4.32,4.3,4.5,4.2,0.11,Low
+Switzerland,1,4.1,4.1,4.1,4.1,0.0,Low
+Oman,6,4.43,4.4,4.8,4.2,0.21,Low
+Alaska Earthquake,1,7.3,7.3,7.3,7.3,0.0,High
+near the north coast of Greenland,3,4.7,4.3,5.8,4.0,0.96,Medium
+Dominica,2,4.3,4.3,4.4,4.2,0.14,Low
+Malawi,4,4.47,4.5,4.6,4.3,0.13,Low
+Trinidad and Tobago,1,4.4,4.4,4.4,4.4,0.0,Low
+east of the Philippine Islands,1,6.2,6.2,6.2,6.2,0.0,Medium
+Sea of Okhotsk,1,4.1,4.1,4.1,4.1,0.0,Low
+South Georgia Rise,1,4.6,4.6,4.6,4.6,0.0,Low
+east of Severnaya Zemlya,1,4.9,4.9,4.9,4.9,0.0,Low
+Idaho,4,4.12,4.1,4.3,4.0,0.15,Low
+north of Franz Josef Land,1,5.2,5.2,5.2,5.2,0.0,Medium
+Xizang-Qinghai border region,4,4.4,4.4,4.6,4.2,0.16,Low
+Thailand,1,4.2,4.2,4.2,4.2,0.0,Low
+Prince Edward Islands region,4,4.72,4.75,4.9,4.5,0.21,Low
+Chad,2,4.4,4.4,4.4,4.4,0.0,Low
+Anguilla,3,4.33,4.4,4.4,4.2,0.12,Low
+South Georgia Island region,2,4.95,4.95,5.0,4.9,0.07,Medium
+Bosnia and Herzegovina,1,4.4,4.4,4.4,4.4,0.0,Low
+Tennessee,1,4.1,4.1,4.1,4.1,0.0,Low
+Uganda,2,4.6,4.6,4.7,4.5,0.14,Low
+New Mexico,4,4.62,4.45,5.4,4.2,0.57,Medium
+2025 Drake Passage Earthquake,1,7.4,7.4,7.4,7.4,0.0,High
+west of Vancouver Island,1,4.2,4.2,4.2,4.2,0.0,Low
+west of the Galapagos Islands,11,4.59,4.5,5.3,4.2,0.36,Medium
+east central Pacific Ocean,2,4.25,4.25,4.3,4.2,0.07,Low
+southeast central Pacific Ocean,1,5.2,5.2,5.2,5.2,0.0,Medium
+Qatar,4,4.07,4.1,4.1,4.0,0.05,Low
+Burma,3,4.5,4.5,4.6,4.4,0.1,Low
+Burma (Myanmar) Earthquake,1,7.7,7.7,7.7,7.7,0.0,High
+North Korea,1,4.1,4.1,4.1,4.1,0.0,Low
+Saint Kitts and Nevis,1,4.1,4.1,4.1,4.1,0.0,Low
+Kuwait,1,4.3,4.3,4.3,4.3,0.0,Low
+Western Caribbean Sea,1,5.4,5.4,5.4,5.4,0.0,Medium
+Georgia,1,4.1,4.1,4.1,4.1,0.0,Low
+Zimbabwe,2,4.4,4.4,4.5,4.3,0.14,Low
+Washington,1,4.5,4.5,4.5,4.5,0.0,Low
+Arctic Ocean,1,4.7,4.7,4.7,4.7,0.0,Low
+Federated States of Micronesia region,1,4.6,4.6,4.6,4.6,0.0,Low
+Bahamas,1,4.1,4.1,4.1,4.1,0.0,Low
+northwest of New Zealand,1,4.9,4.9,4.9,4.9,0.0,Low
+Southern Tibetan Plateau,50,4.47,4.4,5.2,4.0,0.33,Medium
+MX,1,4.37,4.37,4.37,4.37,0.0,Low
+southern Pacific Ocean,1,4.6,4.6,4.6,4.6,0.0,Low
+Norway,1,4.5,4.5,4.5,4.5,0.0,Low
+Gabon,1,4.3,4.3,4.3,4.3,0.0,Low
+Tibetan Plateau,3,4.83,4.9,5.2,4.4,0.4,Medium
+south of Australia,1,4.7,4.7,4.7,4.7,0.0,Low
+2025 Southern Tibetan Plateau Earthquake,1,7.1,7.1,7.1,7.1,0.0,High
