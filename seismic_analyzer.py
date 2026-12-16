@@ -9,7 +9,7 @@ earthquake records by geographical region.
 import pandas as pd
 import statistics
 from earthquake import Earthquake
-from visualization import create_visualizations
+
 
 class SeismicAnalyzer:
     """Manage and analyze a collection of earthquakes."""
@@ -73,7 +73,29 @@ class SeismicAnalyzer:
 
             print("\nStrongest earthquake:")
             print(strongest)
+            
+    def top_earthquakes(self, count = 5):
+        """Return the strongest earthquakes, sorted by magnitude."""
+        #Special function: sorted() with a lambda as the sort key
+        return sorted(self.earthquakes,
+                      key=lambda quake: quake.magnitude,
+                      reverse=True)[:count]
 
+    def count_major_earthquakes(self, threshold=6.0):
+        """Count earthquakes at or above the magnitude threshold."""
+        #Generator expression: counts matches without building a list
+        return sum(1 for quake in self.earthquakes
+                   if quake.magnitude >= threshold)
+
+    def high_activity_strong_regions(self):
+        """Find regions that are both frequent and have strong quakes."""
+        stats_table = self.calculate_statistics()
+    
+        #Set operations: intersection of two sets of region names
+        frequent = set(stats_table[stats_table["Frequency"] >= 100]["Region"])
+        strong = set(stats_table[stats_table["Highest Magnitude"] >= 6.0]["Region"])
+        return frequent & strong
+    
     def calculate_statistics(self):
         """Calculate earthquake statistics for each region."""
 
@@ -83,10 +105,7 @@ class SeismicAnalyzer:
         # Calculate statistics for each geographical region
         for region, earthquakes in self.regions.items():
 
-            magnitudes = []
-
-            for earthquake in earthquakes:
-                magnitudes.append(earthquake.magnitude)
+            magnitudes = [quake.magnitude for quake in earthquakes]
 
             # Calculate frequency and magnitude statistics
             frequency = len(magnitudes)
@@ -114,6 +133,7 @@ class SeismicAnalyzer:
 
         # Convert the results into a Pandas DataFrame
         return pd.DataFrame(results)
+        
     def classify_risk(self):
         """Classify regions based on earthquake frequency and magnitude."""
 
@@ -142,7 +162,7 @@ class SeismicAnalyzer:
 
         return results       
 if __name__ == "__main__":
-
+    from visualization import create_visualizations
     try:
         # Load the cleaned earthquake dataset
         data = pd.read_csv("cleaned_earthquakes.csv")
@@ -169,9 +189,9 @@ if __name__ == "__main__":
         )
                 # Export regional statistics and risk classifications
         try:
-            statistics = analyzer.calculate_statistics()
+            stats_table = analyzer.calculate_statistics()
 
-            statistics.to_csv(
+            stats_table.to_csv(
                 "regional_statistics.csv", index=False
             )
 
@@ -196,4 +216,3 @@ if __name__ == "__main__":
     except KeyError as error:
         print("Error: Missing required column:", error)
 
-        
