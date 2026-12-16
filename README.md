@@ -168,6 +168,8 @@ United States Geological Survey (USGS) Earthquake Catalog
 
 https://earthquake.usgs.gov/earthquakes/search/
 
-##Project Video
+## Project Video
+
 The following video presents our project introduction, live demonstration, and explanation of the seismic analysis results
+
 [Watch Our Project Demonstration] (https://youtu.be/oF8A3C6lOoQ) 
