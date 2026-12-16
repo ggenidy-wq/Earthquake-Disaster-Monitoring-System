@@ -172,4 +172,4 @@ https://earthquake.usgs.gov/earthquakes/search/
 
 The following video presents our project introduction, live demonstration, and explanation of the seismic analysis results
 
-[Watch Our Project Demonstration] (https://youtu.be/oF8A3C6lOoQ) 
+[Watch Our Project Demonstration](https://youtu.be/oF8A3C6lOoQ) 
