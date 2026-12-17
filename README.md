@@ -53,6 +53,7 @@ The purpose of this project is to demonstrate how Python programming and data an
 ### Risk Classification Rules
 
 Risk Level | Rule
+|---|---|
 High       | frequency>=500 or highest magnitude >= 7.0
 Medium     | frequency>=100 or highest magnitude >= 5.0
 Low        | everything else 
@@ -156,7 +157,6 @@ Both unit tests should pass.
 
 | Requirement | Implementation |
 |---|---|
-
 | Two meaningful classes  | Earthquake and SeismicAnalyzer. Composition is demonstrated through SeismicAnalyzer storing Earthquake objects. |
 | Two meaningful functions | load_data(), clean_data(), create_visualizations(), and main(). |
 | Two advanced libraries | pandas and matplotlib. |
@@ -174,7 +174,6 @@ The project implements five Part 2 programming components.
 
 | Component | Implementation |
 |---|---|
-
 | List comprehension | Creates a list of magnitudes in calculate_statistics(). |
 | Built-in module | Uses statistics for mean, median, and standard deviation. |
 | Generator expression | Counts major earthquakes in count_major_earthquakes(). |
