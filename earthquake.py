@@ -20,6 +20,15 @@ class Earthquake:
         self.date = date
 
         # Store geographical coordinates as a tuple
+        latitude = float(latitude)
+        longitude = float(longitude)
+
+        #Reject physically impossible values
+        if not 0 <= self.magnitude <=10:
+            raise ValueError(f"Magnitude out of range: {self.magnitude}")
+        if not (-90 <= latitude <= 90 and -180 <= longitude <= 190):
+            raise ValueError(f"Invalid coordinates: {latitude}, {longitude}")
+
         self.coordinates = (latitude, longitude)
 
         # Extract the region from the location
