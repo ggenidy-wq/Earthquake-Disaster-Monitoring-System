@@ -12,9 +12,25 @@ Email: [ggenidy@stevens.edu]
 
 ### Main Contribution of Each Member
 
-- Munachimso :
-- Gloria : 
+## Munachimso : 
+- Developed the earthquake data loading and cleaning functions
+- Implemented the Earthquake class and data validation
+- Developed and integrated the main Jupyter Notebook
+- Contributed to program debugging, testing, and GitHub documentation
 
+## Gloria : 
+- Developed the SeismicAnalyzer class and regional statistical analysis
+- Implemented seismic risk classification
+- Developed earthquake data visualization using Matplotlib
+- Contributed to unit testing, debugging, and project documentation
+
+## Shared Contributions 
+- Project planning and design
+- Dataset selection and analysis
+- Program integration and verification
+- Project video preparation and demonstration
+- Final review and GitHub repository management
+  
 ## 1. Project Description
 
 This project analyzes real earthquake data obtained from the United States Geological Survey (USGS) Earthquake Catalog. The program cleans earthquake records, organizes earthquakes by geographical region, calculates statistical information, classifies regional seismic risk, and generates visualizations.
@@ -139,7 +155,7 @@ Both unit tests should pass.
 
 | Requirement | Implementation |
 
-| Two meaningful classes | Earthquake and SeismicAnalyzer. Composition is demonstrated through SeismicAnalyzer storing Earthquake objects. |
+| Two meaningful classes  | Earthquake and SeismicAnalyzer. Composition is demonstrated through SeismicAnalyzer storing Earthquake objects. |
 | Two meaningful functions | load_data(), clean_data(), create_visualizations(), and main(). |
 | Two advanced libraries | pandas and matplotlib. |
 | Exception handling and testing | FileNotFoundError, EmptyDataError, ValueError, KeyError, TypeError, and other exceptions are handled. Two Pytest tests verify statistics and risk classification. |
