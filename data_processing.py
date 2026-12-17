@@ -9,7 +9,7 @@ from the USGS Earthquake Catalog.
 import pandas as pd
 
 
-def load_data(filename="earthquakes.csv"):
+def load_data(filename="earthquakes (5).csv"):
     """Load earthquake records from a CSV file."""
     try:
         data = pd.read_csv(filename)
