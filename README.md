@@ -72,8 +72,9 @@ regional_risk_summary.csv   Regional risk classification results
 magnitude_distribution.png  Earthquake magnitude histogram 
 regional_frequency.png      Regional earthquake frequency bar chart 
 earthquake_locations.png    Geographical earthquake scatter plot 
+earthquake.py               Defines the Earthquake class
+seismic_analyzer.py         Performs statistical and risk analysis
 risk_distribution.png       Regional seismic risk pie chart 
-requirements.txt            Required Python dependencies 
 README.md                   Project documentation and execution instructions 
 
 
@@ -154,6 +155,7 @@ Both unit tests should pass.
 ## 5. Part 1 Requirements Mapping
 
 | Requirement | Implementation |
+|---|---|
 
 | Two meaningful classes  | Earthquake and SeismicAnalyzer. Composition is demonstrated through SeismicAnalyzer storing Earthquake objects. |
 | Two meaningful functions | load_data(), clean_data(), create_visualizations(), and main(). |
@@ -171,6 +173,7 @@ Both unit tests should pass.
 The project implements five Part 2 programming components.
 
 | Component | Implementation |
+|---|---|
 
 | List comprehension | Creates a list of magnitudes in calculate_statistics(). |
 | Built-in module | Uses statistics for mean, median, and standard deviation. |
