@@ -1,44 +1,37 @@
 """Main program for the earthquake monitoring and seismic risk analysis system."""
 
-import pandas as pd
 from seismic_analyzer import SeismicAnalyzer
 from visualization import create_visualizations
 from data_processing import load_data, clean_data
 
+
 def main():
+    """Execute the earthquake analysis and generate results."""
+    
+    print("Earthquake Monitoring and Seismic Risk Analysis")
+    print("=" * 50)
+    
     # Load and clean the original earthquake data
     data = load_data("earthquakes.csv")
-
     if data is None:
         return
 
     cleaned_data = clean_data(data)
-
     if cleaned_data is None:
         return
-    """Execute the earthquake analysis and generate results."""
-
-    print("Earthquake Monitoring and Seismic Risk Analysis")
-    print("=" * 50)
 
     try:
-        # Load the cleaned earthquake dataset
-        data = pd.read_csv("cleaned_earthquakes.csv")
+        print("Total earthquake records:", len(cleaned_data))
 
-        print("Total earthquake records:", len(data))
+        # Create the seismic analyzer 
+        analyzer = SeismicAnalyzer(cleaned_data)
 
-        # Create the seismic analyzer
-        analyzer = SeismicAnalyzer(data)
-
-        # Calculate regional statistics
-        statistics = analyzer.calculate_statistics()
-
-        # Classify regional seismic risk
+        stats_table = analyzer.calculate_statistics()
         risk_results = analyzer.classify_risk()
 
         # Display the regional statistics
         print("\nRegional Earthquake Statistics:")
-        print(statistics.head(10).to_string(index=False))
+        print(stats_table.head(10).to_string(index=False))
 
         # Display the regional risk classifications
         print("\nRegional Seismic Risk Classification:")
@@ -46,18 +39,27 @@ def main():
             ["Region", "Frequency", "Highest Magnitude", "Risk Level"]
         ].head(10).to_string(index=False))
 
+        print("\nEarthquakes with magnitudes 6.0 or higher:",
+              analyzer.count_major_earthquakes())
+
+        print("\nTop 3 strongest earthquakes:")
+       
+        for quake in analyzer.top_earthquakes(3):
+            print(quake)
+
+        print("\nHigh-activity regions with strong earthquakes:",
+              sorted(analyzer.high_activity_strong_regions()))
+
         # Export the results to CSV files
-        statistics.to_csv("regional_statistics.csv", index=False)
+        stats_table.to_csv("regional_statistics.csv", index=False)
         risk_results.to_csv("regional_risk_summary.csv", index=False)
 
         # Generate all four graphs
-        create_visualizations(data, risk_results)
+        create_visualizations(cleaned_data, risk_results)
 
         print("\nAnalysis completed successfully.")
         print("All results and visualizations have been saved.")
 
-    except FileNotFoundError:
-        print("Error: Earthquake dataset was not found.")
 
     except ValueError as error:
         print("Error: Invalid earthquake data:", error)
