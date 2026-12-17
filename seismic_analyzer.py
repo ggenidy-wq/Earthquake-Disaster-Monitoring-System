@@ -74,7 +74,7 @@ class SeismicAnalyzer:
             print("\nStrongest earthquake:")
             print(strongest)
             
-    def top_earthquakes(self, count = 5):
+    def top_earthquakes(self, count=5):
         """Return the strongest earthquakes, sorted by magnitude."""
         #Special function: sorted() with a lambda as the sort key
         return sorted(self.earthquakes,
@@ -160,6 +160,7 @@ class SeismicAnalyzer:
         # Add risk classifications to the statistics table
         results["Risk Level"] = risk_levels
 
-        return results       
+        return results      
+        
 if __name__ == "__main__":
     print("Run main.py or main.ipynb to execute the full analysis.")
