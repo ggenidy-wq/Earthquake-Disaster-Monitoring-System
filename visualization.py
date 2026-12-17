@@ -1,6 +1,5 @@
 """Generate visualizations for earthquake data and seismic risk."""
 
-import pandas as pd
 import matplotlib
 
 matplotlib.use("Agg")
