@@ -15,7 +15,7 @@ Email: [ggenidy@stevens.edu]
 - Munachimso :
 - Gloria : 
 
-## 1. Project Description**
+## 1. Project Description
 
 This project analyzes real earthquake data obtained from the United States Geological Survey (USGS) Earthquake Catalog. The program cleans earthquake records, organizes earthquakes by geographical region, calculates statistical information, classifies regional seismic risk, and generates visualizations.
 
@@ -42,7 +42,7 @@ Medium     | frequency>=100 or highest magnitude >= 5.0
 Low        | everything else 
 
 
-## 2. Project File and Module Structure**
+## 2. Project File and Module Structure
 
 main.ipynb                  MAIN PROGRAM (run this)
 main.py                     Optional script version of the main program
@@ -63,7 +63,7 @@ README.md                   Project documentation and execution instructions
 
 How the pieces connect: main.ipynb imports load_data and clean_data from data_processing.py, builds a SeismicAnalyzer (which creates one Earthquake object for each cleaned record), then passes the results to create_visualizations in visualization.py. test_seismic_analyzer.py tests Earthquake and SeismicAnalyzer.
 
-**3. Dependencies, Environment, and Kernel**
+## 3. Dependencies, Environment, and Kernel
 
 Python Version: 3.12 
 
@@ -138,7 +138,7 @@ Both unit tests should pass.
 ## 5. Part 1 Requirements Mapping
 
 | Requirement | Implementation |
-|---|---|
+
 | Two meaningful classes | Earthquake and SeismicAnalyzer. Composition is demonstrated through SeismicAnalyzer storing Earthquake objects. |
 | Two meaningful functions | load_data(), clean_data(), create_visualizations(), and main(). |
 | Two advanced libraries | pandas and matplotlib. |
@@ -155,7 +155,7 @@ Both unit tests should pass.
 The project implements five Part 2 programming components.
 
 | Component | Implementation |
-|---|---|
+
 | List comprehension | Creates a list of magnitudes in calculate_statistics(). |
 | Built-in module | Uses statistics for mean, median, and standard deviation. |
 | Generator expression | Counts major earthquakes in count_major_earthquakes(). |
@@ -185,7 +185,7 @@ The project implements five Part 2 programming components.
 - Unit tests passed: 2
 
 
-## 9. Data Source**
+## 9. Data Source
 
 United States Geological Survey (USGS) Earthquake Catalog
 
