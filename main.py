@@ -12,7 +12,7 @@ def main():
     print("=" * 50)
     
     # Load and clean the original earthquake data
-    data = load_data("earthquakes.csv")
+    data = load_data("earthquakes (5).csv")
     if data is None:
         return
 
