@@ -2,8 +2,14 @@ Earthquake and Disaster Monitoring and Seismic Risk Analysis System
 
 Project Authors:
 
-Munachimso Nwadukwe
-Gloria-Anastasia Genidy
+Munachimso Nwadukwe [20030600] [mnwadukw@stevens.edu]
+
+Gloria-Anastasia Genidy 
+
+Main Contribution of Each Member
+
+- Munachimso :
+- Gloria : 
 
 1. Project Description
 
@@ -11,7 +17,17 @@ This project analyzes real earthquake data obtained from the United States Geolo
 
 The purpose of this project is to demonstrate how Python programming and data analysis can be used to better understand earthquake activity around the world.
 
-2. Required Libraries
+Intended Users: Students, researchers, anyone who wants a clear regional summary of historical earthquake activity.
+
+Funactionalities
+  1. **Data loading and cleaning:** reads earthquakes.csv, removes missing values, invalid coordinates, invalid magnitudes (keeps 4 to 10), and duplicate records, then saves cleaned_earthquakes.csv.
+2.**** Regional grouping:**** converts every record into an Earthquake object and groups the objects by region.
+3. **Statistics:** frequency, average, median, highest, lowest magnitude, and standard deviation per region.
+4. **Risk classification:** Low, Medium, or High, based on frequency and highest magnitude (rules below).
+5. **Extra analysis:** count of earthquakes of magnitude 6.0 or higher, top N strongest earthquakes, and regions that are both highly active and have strong earthquakes.
+Exports and visualizations: two result CSV files and four PNG graphs.
+
+**2. Required Libraries**
 
 Pandas
 Matplotlib
